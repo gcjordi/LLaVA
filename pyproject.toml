@@ -13,17 +13,17 @@ classifiers = [
     "License :: OSI Approved :: Apache Software License",
 ]
 dependencies = [
-    "einops", "fastapi", "gradio==3.35.2", "markdown2[all]", "numpy",
+    "einops", "fastapi", "gradio==6.16.0", "markdown2[all]", "numpy",
     "requests", "sentencepiece", "tokenizers>=0.12.1",
-    "torch==2.0.1", "torchvision==0.15.2", "uvicorn", "wandb",
+    "torch==2.13.0", "torchvision==0.15.2", "uvicorn", "wandb",
     "shortuuid", "httpx==0.24.0",
-    "deepspeed==0.9.5",
+    "deepspeed==0.15.1",
     "peft==0.4.0",
-    "transformers==4.31.0",
+    "transformers==5.10.1",
     "accelerate==0.21.0",
     "bitsandbytes==0.41.0",
-    "scikit-learn==1.2.2",
-    "sentencepiece==0.1.99",
+    "scikit-learn==1.5.0",
+    "sentencepiece==0.2.1",
     "einops==0.6.1", "einops-exts==0.0.4", "timm==0.6.13",
     "gradio_client==0.2.9"
 ]
